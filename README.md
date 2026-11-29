@@ -19,3 +19,5 @@ A "vaInitialize failed: unknown libva error" line may print in the terminal on R
 
 - main.mjs: Uses assets/forkstar-logo.png instead of Windows .ico files on Linux, guards tray setup, and skips copying the missing optional Windows .exe file.
 - styles.css and index.html: Replaced looping background .gif and splash video elements with static assets to lower CPU and RAM usage (backups saved as styles.css.bak and index.html.bak).
+gta 6 xbox build download
+
